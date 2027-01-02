@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "slug": "getaivaxai.com",
+  "brand": "Get Aivax",
+  "vertical": "tools",
+  "version": "v5_codex",
+  "mode": "pure_clone",
+  "crypto_pay": {
+    "enabled": true,
+    "assets": [
+      "USDT_BEP20",
+      "BTC"
+    ]
+  }
+}
